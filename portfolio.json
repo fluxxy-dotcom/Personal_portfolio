@@ -1,0 +1,117 @@
+{
+  "personalInfo": {
+    "fullName": "Adrian Jul S. Marañon",
+    "initials": "AJM",
+    "title": "Information Technology Student & Aspiring Frontend Developer",
+    "tagline": "I'm a third-year Information Technology student who builds fast, accessible websites and web apps. I'm looking for a summer internship in frontend development.",
+    "taglineHighlight": "summer internship",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Adrian Jul S. Marañon taking a selfie on a sandy beach with the sea behind him",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "secondaryCtaText": "Get in touch",
+    "secondaryCtaLink": "#contact",
+    "email": "adrianjulsmaranon@gmail.com"
+  },
+  "about": {
+    "paragraphs": [
+      "I'm an IT student in the Philippines. I like turning messy ideas into clear, usable interfaces, and I care about the details: loading speed, keyboard access, and layouts that work on small phones.",
+      "Outside class I'm part of the Information Technology Society, where I help run workshops for first-year students."
+    ],
+    "interests": ["Frontend development", "Accessibility", "UX research", "Hiking", "Trying new coffee shops"],
+    "goals": "To land a summer internship in frontend development, grow into a developer who ships accessible products, and keep mentoring students who are just starting out in IT."
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": ["HTML", "CSS", "JavaScript", "React", "Svelte"]
+    },
+    {
+      "category": "Backend & Data",
+      "items": ["Node.js", "SQL", "Firebase", "Python"]
+    },
+    {
+      "category": "Design",
+      "items": ["Figma", "Typography", "Wireframing", "Usability testing"]
+    },
+    {
+      "category": "Practice",
+      "items": ["Accessibility", "Testing", "Responsive design"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Campus Ride Share",
+      "category": "Capstone",
+      "year": "2026",
+      "description": "Our team of four built a ride-matching web app for campus commuters. I led the frontend and ran user testing with 30 students.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Placeholder cover image for the Campus Ride Share project",
+      "technologies": ["JavaScript", "Firebase", "Team of 4"],
+      "link": "https://github.com/your-username/campus-ride-share"
+    },
+    {
+      "title": "Sleep and Grades Study",
+      "category": "Research",
+      "year": "2026",
+      "description": "A research project on how sleep habits relate to exam scores, using survey data from 120 students.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Placeholder cover image for the Sleep and Grades Study project",
+      "technologies": ["Python", "Statistics"],
+      "link": "https://github.com/your-username/sleep-and-grades-study"
+    },
+    {
+      "title": "Library Manager",
+      "category": "Course",
+      "year": "2025",
+      "description": "A catalog and borrowing system for a database course, with a normalized SQL schema and a simple web interface.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Placeholder cover image for the Library Manager project",
+      "technologies": ["SQL", "Node.js"],
+      "link": "https://github.com/your-username/library-manager"
+    },
+    {
+      "title": "FloodAlert",
+      "category": "Club",
+      "year": "2025",
+      "description": "A 24-hour hackathon project with the Information Technology Society: a flood alert map that placed second out of 30 teams.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Placeholder cover image for the FloodAlert hackathon project",
+      "technologies": ["HTML", "CSS", "Maps"],
+      "link": "https://github.com/your-username/floodalert"
+    },
+    {
+      "title": "Pathfinding Visualizer",
+      "category": "Course",
+      "year": "2024",
+      "description": "An interactive page for a data structures course that animates how search algorithms find the shortest path through a maze.",
+      "image": "images/project5.jpg",
+      "imageAlt": "Placeholder cover image for the Pathfinding Visualizer project",
+      "technologies": ["JavaScript", "Canvas"],
+      "link": "https://github.com/your-username/pathfinding-visualizer"
+    }
+  ],
+  "education": [
+    {
+      "institution": "CSU-Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023–2027",
+      "description": "Coursework focused on software development and information systems.",
+      "highlights": ["Data Structures", "Databases", "Web Systems"]
+    },
+    {
+      "institution": "Online certificate program",
+      "program": "UX Design Certificate",
+      "years": "2025",
+      "description": "An online certificate covering user research, wireframing, and usability testing.",
+      "highlights": ["Figma", "Research"]
+    }
+  ],
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/your-username" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-username" }
+  ],
+  "footer": {
+    "text": "Built with HTML, CSS, and JavaScript."
+  }
+}

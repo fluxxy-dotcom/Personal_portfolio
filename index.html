@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio</title>
+<meta name="description" content="Personal portfolio website powered by a JSON data file.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" id="logo">Portfolio</a>
+    <div class="hdr-actions">
+      <nav id="menu" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme" class="icon-btn" type="button" aria-label="Switch color theme">◐</button>
+      <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap" aria-busy="true">
+  <!-- Loading / error feedback -->
+  <div id="status" class="status" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Loading portfolio…</p>
+  </div>
+
+  <!-- Section placeholders: JavaScript fills these from data/portfolio.json -->
+  <section id="hero" class="hero" aria-labelledby="name" hidden></section>
+  <section id="about" class="about" aria-labelledby="about-title" hidden>
+    <h2 id="about-title">About me</h2>
+    <div id="about-content" class="about-grid"></div>
+  </section>
+  <section id="skills" aria-labelledby="skills-title" hidden>
+    <h2 id="skills-title">Skills</h2>
+    <div id="skills-list" class="skills-grid"></div>
+  </section>
+  <section id="projects" aria-labelledby="projects-title" hidden>
+    <h2 id="projects-title">Projects</h2>
+    <div class="toolbar">
+      <div id="filters" class="filters" role="group" aria-label="Filter projects by category"></div>
+      <label class="search" for="search">
+        <span class="sr-only">Search projects</span>
+        <input id="search" type="search" placeholder="Search projects…" autocomplete="off">
+      </label>
+    </div>
+    <div id="projects-list" class="project-grid"></div>
+    <p id="no-results" class="muted" role="status" hidden>No projects match your search.</p>
+  </section>
+  <section id="education" aria-labelledby="education-title" hidden>
+    <h2 id="education-title">Education</h2>
+    <div id="education-list" class="edu-list"></div>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title" hidden>
+    <h2 id="contact-title">Let’s work together</h2>
+    <a id="email" class="mail" href="#"></a>
+    <ul id="social-list" class="links"></ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap" id="footer-content"></div>
+</footer>
+
+<button id="toTop" class="to-top" type="button" aria-label="Back to top" hidden>↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
