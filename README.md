@@ -2,8 +2,8 @@
 
 **Author:** Adrian Jul S. Marañon
 **Course:** IT 110 – Final Project
-**GitHub repository:** https://github.com/YOUR-USERNAME/YOUR-REPO   <!-- TODO: replace -->
-**Live site:** https://YOUR-USERNAME.github.io/YOUR-REPO/            <!-- TODO: replace -->
+**GitHub repository:**https://fluxxy-dotcom.github.io/Personal_portfolio/ 
+**Live site:**https://fluxxy-dotcom.github.io/Personal_portfolio/        
 
 ## Description
 A personal portfolio website whose content (profile, about, skills, projects, education, contact and social links) comes entirely from `data/portfolio.json`. `index.html` only contains semantic section placeholders; `js/script.js` fetches the JSON and builds the page with DOM manipulation.
